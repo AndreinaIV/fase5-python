@@ -19,7 +19,7 @@ def calcular_clasificacion(duracion, click):
 
 # Recorrer cada fila de la matriz
 for fila in matriz:
-    id = fila[0]
+    id_cliente = fila[0]
     duracion = fila[1]
     click = fila[2]
     clasificacion = calcular_clasificacion(duracion, click)
